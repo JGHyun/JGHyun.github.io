@@ -222,7 +222,7 @@ a:hover { color: var(--ink); }
 }
 body.nav-open .scrim { opacity: 1; visibility: visible; }
 
-@media (max-width: 52rem) {
+@media (max-width: 60rem) {
   .nav-toggle { display: block; }
 
   /* backdrop-filter가 fixed 자손의 기준 박스가 되어 메뉴가 잘리므로 모바일에서는 해제 */
@@ -914,3 +914,51 @@ dialog.lightbox .lightbox__close {
     transition-duration: 0.001ms !important;
   }
 }
+
+/* =========================================================
+   Vulnerabilities
+   ========================================================= */
+.table--vuln .c-id { width: 10.5rem; }
+.table--vuln .c-product {
+  width: 12rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.table--vuln .ver { white-space: nowrap; }
+.table--vuln .c-summary {
+  color: var(--ink-70);
+  line-height: 1.6;
+}
+.table--vuln .c-lead { width: 8.5rem; white-space: nowrap; }
+.table--vuln .c-link { width: 4.5rem; white-space: nowrap; text-align: center; }
+.table--vuln .c-link a { font-weight: 600; }
+
+.table--vuln code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  padding: 0.05em 0.3em;
+  border-radius: 4px;
+  background: var(--rule-soft);
+  color: var(--ink);
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 태블릿 폭: 보조 열을 줄여 Summary 칸 확보 */
+@media (max-width: 64rem) {
+  .table--vuln .c-id { width: auto; }
+  .table--vuln .c-product { width: 8.5rem; }
+  .table--vuln .c-lead { width: auto; }
+}
+
+@media (max-width: 48rem) {
+  .table--vuln .c-id,
+  .table--vuln .c-product,
+  .table--vuln .c-lead,
+  .table--vuln .c-link { width: auto; white-space: normal; text-align: left; }
+  .table--vuln .c-summary::before { display: block; margin-bottom: 0.2rem; }
+}
+
+/* 내용이 짧은 페이지에서도 푸터가 화면 하단에 붙도록 */
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+main { flex: 1 0 auto; }
