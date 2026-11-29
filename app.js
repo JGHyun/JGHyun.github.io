@@ -41,7 +41,7 @@
     });
 
     // 데스크톱으로 넓어지면 상태 초기화
-    window.matchMedia("(min-width: 52.0625rem)").addEventListener("change", function (e) {
+    window.matchMedia("(min-width: 60.0625rem)").addEventListener("change", function (e) {
       if (e.matches) setOpen(false);
     });
   }
