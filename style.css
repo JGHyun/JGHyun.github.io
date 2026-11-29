@@ -50,6 +50,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   overflow-x: clip;
+  /* 내용이 짧아 스크롤바가 없는 페이지도 스크롤바 자리를 비워 두어 정렬이 흔들리지 않게 */
+  scrollbar-gutter: stable;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--bar-h) + 1rem);
 }
