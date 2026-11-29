@@ -989,3 +989,61 @@ main { flex: 1 0 auto; }
   .table--vuln .c-link a:first-of-type { display: inline; }
   .table--vuln .c-link a + a { margin: 0.25rem 0 0 5.1rem; width: max-content; }
 }
+
+/* =========================================================
+   Background — 도면 격자
+   ========================================================= */
+:root { --paper: #f5f7f9; }
+body {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, rgba(11, 29, 46, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 29, 46, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+}
+.bar { background: rgba(245, 247, 249, 0.9); }
+
+/* =========================================================
+   Page head — 하위 페이지 상단 띠
+   ========================================================= */
+.pagehead {
+  position: relative;
+  background: var(--panel);
+  color: var(--panel-text);
+  overflow: hidden;
+  isolation: isolate;
+}
+.pagehead::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(to right, rgba(127, 209, 196, 0.13) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(127, 209, 196, 0.13) 1px, transparent 1px);
+  background-size: 2.75rem 2.75rem;
+  -webkit-mask-image: radial-gradient(90% 140% at 85% 0%, #000 0%, transparent 70%);
+  mask-image: radial-gradient(90% 140% at 85% 0%, #000 0%, transparent 70%);
+}
+.pagehead__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+  padding-block: clamp(2rem, 1.4rem + 2.6vw, 3.4rem) clamp(1.7rem, 1.2rem + 2vw, 2.7rem);
+}
+.pagehead__title {
+  margin: 0;
+  font-size: clamp(2rem, 1.2rem + 3.4vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+.pagehead__ko {
+  margin: 0;
+  font-size: clamp(1rem, 0.9rem + 0.6vw, 1.375rem);
+  font-weight: 600;
+  color: var(--signal-up);
+}
