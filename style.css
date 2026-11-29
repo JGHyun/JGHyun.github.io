@@ -971,3 +971,10 @@ main { flex: 1 0 auto; }
   font-weight: 500;
   color: var(--ink-70);
 }
+
+/* 수행중 과제 기간 아래 (현재) 표시 */
+.table tr.is-ongoing .c-period .c-sub { color: var(--mark); font-weight: 600; }
+@media (max-width: 48rem) {
+  /* 카드형에서는 라벨 폭만큼 들여서 날짜 바로 아래에 맞춤 */
+  .table .c-period .c-sub { margin-left: 5.1rem; }
+}
