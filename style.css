@@ -394,8 +394,8 @@ body.nav-open .scrim { opacity: 1; visibility: visible; }
 }
 /* 모바일: 2칸 + 3칸 (논문·연구과제를 넓게) */
 @media (max-width: 34rem) {
-  .ledger div { grid-column: span 2; }
   .ledger div:nth-child(-n + 2) { grid-column: span 3; }
+  .ledger div:nth-child(n + 3) { grid-column: span 2; }
 }
 
 /* =========================================================
