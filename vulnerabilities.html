@@ -6,7 +6,7 @@
 <title>전규현 | Vulnerabilities</title>
 <meta name="description" content="GyuHyunJeon이 발견하고 보고한 보안 취약점(CVE) 목록.">
 <meta name="theme-color" content="#0b1d2e">
-<link rel="stylesheet" href="style.css?v=20261129">
+<link rel="stylesheet" href="style.css?v=20261129e">
 </head>
 <body>
 
@@ -69,7 +69,7 @@
           </tr>
           <tr>
             <td class="c-period c-id num" data-label="ID">CVE-2026-138109</td>
-            <td class="c-product" data-label="Vendor &amp; Product">davenardella snap7 <span class="ver">(&le;&nbsp;1.4.3)</span></td>
+            <td class="c-product" data-label="Vendor &amp; Product">davenardella snap7 <span class="ver">(&le;&nbsp;1.4.3)</span><span class="c-sub c-desc">Snap7: an open-source communication library for Siemens S7 PLCs</span></td>
             <td class="c-summary" data-label="Summary">Stack-based buffer overflow in the S7 server's WriteVar request handler (<code>TS7Worker::PerformFunctionWrite()</code>, <code>src/core/s7_server.cpp</code>). The handler never checks ItemsCount (0&ndash;255) against MaxVars (20) and uses it to index fixed-size stack arrays, so a remote attacker can trigger the overflow.</td>
             <td class="c-lead" data-label="Lead"><b class="me">GyuHyunJeon</b></td>
             <td class="c-link" data-label="Link"><a href="https://www.cve.org/CVERecord?id=CVE-2026-138109#cna-1af790b2-7ee1-4545-860a-a788eba489b5" target="_blank" rel="noopener noreferrer">link</a></td>
@@ -87,6 +87,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261129" defer></script>
+<script src="app.js?v=20261129e" defer></script>
 </body>
 </html>
