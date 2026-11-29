@@ -981,3 +981,11 @@ main { flex: 1 0 auto; }
 
 /* 취약점 표: 제품 아래 설명은 일반 굵기 */
 .table .c-desc { font-weight: 400; line-height: 1.5; margin-top: 0.3rem; }
+
+/* 취약점 표: NVD / CVE 링크를 위아래로, 사이에 빈 줄 하나 */
+.table--vuln .c-link a { display: block; }
+.table--vuln .c-link a + a { margin-top: 1.6em; }
+@media (max-width: 48rem) {
+  .table--vuln .c-link a:first-of-type { display: inline; }
+  .table--vuln .c-link a + a { margin: 1.6em 0 0 5.1rem; width: max-content; }
+}
