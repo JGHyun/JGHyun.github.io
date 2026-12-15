@@ -87,7 +87,7 @@ Network · IoT Security &nbsp;|&nbsp; ICS · CPS Security &nbsp;|&nbsp; Cyber Ra
 
 - ghjeon@stealien.com
 - pengchan88@gachon.ac.kr
-- taylor99@naver.com
+- taylor88@naver.com
 
 ---
 
