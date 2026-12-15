@@ -1,4 +1,3 @@
-# JGHyun.github.io
 <div align="center">
 
 # GyuHyun Jeon · 전규현
