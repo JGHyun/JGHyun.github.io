@@ -1062,4 +1062,6 @@ body {
   .timeline .steps li { flex-direction: column; gap: 0.05rem; }
   .steps li::before { top: 4px; }
   .steps li:not(:last-child)::after { top: 16px; height: calc(100% - 12px + 0.55rem); }
+  .steps .degree { display: block; margin: 0.1rem 0 0; }
 }
+.steps .degree { white-space: nowrap; }
