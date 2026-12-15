@@ -353,7 +353,7 @@ body.nav-open .scrim { opacity: 1; visibility: visible; }
 /* ledger strip */
 .ledger {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.75rem;
   margin: clamp(1.75rem, 1.25rem + 2vw, 2.5rem) 0 0;
 }
@@ -388,16 +388,13 @@ body.nav-open .scrim { opacity: 1; visibility: visible; }
   word-break: keep-all;
 }
 
-/* 태블릿: 3칸 + 2칸 */
+/* 태블릿: 3칸 × 2줄 */
 @media (max-width: 48rem) {
-  .ledger { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .ledger div { grid-column: span 2; }
-  .ledger div:nth-child(n + 4) { grid-column: span 3; }
+  .ledger { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-/* 모바일: 2칸 + 3칸 (논문·연구과제를 넓게) */
+/* 모바일: 2칸 × 3줄 */
 @media (max-width: 34rem) {
-  .ledger div:nth-child(-n + 2) { grid-column: span 3; }
-  .ledger div:nth-child(n + 3) { grid-column: span 2; }
+  .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* =========================================================
