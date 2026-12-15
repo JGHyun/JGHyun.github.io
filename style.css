@@ -1049,3 +1049,20 @@ body {
   font-weight: 600;
   color: var(--signal-up);
 }
+
+/* 경력: 한 회사 안의 팀·직책 변화 (점 타임라인) */
+.steps { position: relative; margin: 0.55rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.55rem; }
+.timeline .steps li { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 1rem; padding: 0 0 0 1.6rem; border-top: 0; }
+.steps li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink-45); box-sizing: border-box; }
+.steps li.is-now::before { background: var(--signal); border-color: var(--signal); box-shadow: 0 0 0 3px var(--signal-lo); }
+.steps__date { min-width: 7.6rem; font-size: 0.82rem; font-weight: 500; color: var(--ink-45); font-variant-numeric: tabular-nums; }
+.steps li.is-now .steps__date { color: var(--signal); }
+.steps__role { font-weight: 600; color: var(--ink); }
+.steps li.is-planned::before { background: var(--surface); border-color: #a9b8c6; }
+/* 점과 점 사이 연결선 */
+.steps li:not(:last-child)::after { content: ""; position: absolute; left: 5px; top: calc(0.45em + 12px); height: calc(100% - 12px + 0.55rem); width: 2px; background: var(--rule); }
+@media (max-width: 40rem) {
+  .timeline .steps li { flex-direction: column; gap: 0.05rem; }
+  .steps li::before { top: 4px; }
+  .steps li:not(:last-child)::after { top: 16px; height: calc(100% - 12px + 0.55rem); }
+}
