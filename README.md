@@ -22,7 +22,7 @@ Network · IoT Security &nbsp;|&nbsp; ICS · CPS Security &nbsp;|&nbsp; Cyber Ra
 
 | 논문 | 연구과제 | 사업 | 수상 | 특허 | CVE |
 | :--: | :--: | :--: | :--: | :--: | :--: |
-| **24** | **18** | **1** | **4** | **2** | **3** |
+| **24** | **18** | **1** | **4** | **2** | **4** |
 | 저널 · 학회지 · 학술대회 | 국가 · 위탁 · 용역 | 지원 사업 | 학술대회 | 출원 | 등록 |
 
 ### Research Interests
@@ -79,6 +79,7 @@ Network · IoT Security &nbsp;|&nbsp; ICS · CPS Security &nbsp;|&nbsp; Cyber Ra
 | CVE-2026-138310 | lettoz libnodave (≤ 0.8.5) | Out-of-bounds write | [CVE](https://www.cve.org/CVERecord?id=CVE-2026-138310) · [NVD](https://nvd.nist.gov/vuln/detail/cve-2026-138310) |
 | CVE-2026-138309 | lettoz libnodave (≤ 0.8.5) | Out-of-bounds read | [CVE](https://www.cve.org/CVERecord?id=CVE-2026-138309) · [NVD](https://nvd.nist.gov/vuln/detail/cve-2026-138309) |
 | CVE-2026-138109 | davenardella snap7 (≤ 1.4.3) | Stack-based buffer overflow | [CVE](https://www.cve.org/CVERecord?id=CVE-2026-138109) · [NVD](https://nvd.nist.gov/vuln/detail/cve-2026-138109) |
+| CVE-2026-129920 | NI grpc-device (≤ 2.20.0) | Heap-based buffer overflow | [CVE](https://www.cve.org/CVERecord?id=CVE-2026-129920) · [NVD](https://nvd.nist.gov/vuln/detail/cve-2026-129920) |
 
 → 취약점별 요약: [jghyun.github.io/vulnerabilities.html](https://jghyun.github.io/vulnerabilities.html)
 
