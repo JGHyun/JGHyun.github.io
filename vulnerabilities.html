@@ -66,28 +66,28 @@
           <tr>
             <td class="c-period c-id num" data-label="ID">CVE-2026-138310</td>
             <td class="c-product" data-label="Vendor &amp; Product">lettoz libnodave <span class="ver">(&le;&nbsp;0.8.5)</span><span class="c-sub c-desc">libnodave: an open-source ICS communication library implementing the Siemens S7 protocol</span></td>
-            <td class="c-summary" data-label="Summary">This affects the function <code>_daveReadISOPacket</code> of the file <code>nodave.c</code>. The manipulation results in out-of-bounds write. The attack may be launched remotely</td>
+            <td class="c-summary" data-label="Summary">An out-of-bounds write issue exists in ISO packet handling. This issue affects libnodave 0.8.5 and earlier. A remote attacker may be able to cause a denial of service or memory corruption.</td>
             <td class="c-lead" data-label="Finder"><b class="me">GyuHyunJeon</b></td>
             <td class="c-link" data-label="Link"><a href="https://www.cve.org/CVERecord?id=CVE-2026-138310" target="_blank" rel="noopener noreferrer">CVE</a><a href="https://nvd.nist.gov/vuln/detail/cve-2026-138310" target="_blank" rel="noopener noreferrer">NVD</a></td>
           </tr>
           <tr>
             <td class="c-period c-id num" data-label="ID">CVE-2026-138309</td>
             <td class="c-product" data-label="Vendor &amp; Product">lettoz libnodave <span class="ver">(&le;&nbsp;0.8.5)</span><span class="c-sub c-desc">libnodave: an open-source ICS communication library implementing the Siemens S7 protocol</span></td>
-            <td class="c-summary" data-label="Summary">The impacted element is the function <code>_daveSetupReceivedPDU</code> of the file <code>nodave.c</code> of the component S7 Response PDU Handler. The manipulation leads to out-of-bounds read. The attack may be initiated remotely</td>
+            <td class="c-summary" data-label="Summary">An out-of-bounds read issue exists in S7 response PDU handling. This issue affects libnodave 0.8.5 and earlier. A remote attacker may be able to cause a denial of service or disclose memory contents.</td>
             <td class="c-lead" data-label="Finder"><b class="me">GyuHyunJeon</b></td>
             <td class="c-link" data-label="Link"><a href="https://www.cve.org/CVERecord?id=CVE-2026-138309" target="_blank" rel="noopener noreferrer">CVE</a><a href="https://nvd.nist.gov/vuln/detail/cve-2026-138309" target="_blank" rel="noopener noreferrer">NVD</a></td>
           </tr>
           <tr>
             <td class="c-period c-id num" data-label="ID">CVE-2026-138109</td>
             <td class="c-product" data-label="Vendor &amp; Product">davenardella snap7 <span class="ver">(&le;&nbsp;1.4.3)</span><span class="c-sub c-desc">Snap7: an open-source communication library for Siemens S7 PLCs</span></td>
-            <td class="c-summary" data-label="Summary">Stack-based buffer overflow in the S7 server's WriteVar request handler (<code>TS7Worker::PerformFunctionWrite()</code>, <code>src/core/s7_server.cpp</code>). The handler never checks ItemsCount (0&ndash;255) against MaxVars (20) and uses it to index fixed-size stack arrays, so a remote attacker can trigger the overflow.</td>
+            <td class="c-summary" data-label="Summary">A stack-based buffer overflow issue exists in S7 WriteVar request handling. This issue affects Snap7 1.4.3 and earlier. A remote attacker may be able to cause a denial of service or memory corruption.</td>
             <td class="c-lead" data-label="Finder"><b class="me">GyuHyunJeon</b></td>
             <td class="c-link" data-label="Link"><a href="https://www.cve.org/CVERecord?id=CVE-2026-138109" target="_blank" rel="noopener noreferrer">CVE</a><a href="https://nvd.nist.gov/vuln/detail/cve-2026-138109" target="_blank" rel="noopener noreferrer">NVD</a></td>
           </tr>
           <tr>
             <td class="c-period c-id num" data-label="ID">CVE-2026-129920</td>
             <td class="c-product" data-label="Vendor &amp; Product">NI grpc-device <span class="ver">(&le;&nbsp;2.20.0)</span><br>NI InstrumentStudio <span class="ver">(&lt;&nbsp;27.0.0)</span><span class="c-sub c-desc">grpc-device: NI's gRPC server that provides remote access to NI instrument driver APIs</span></td>
-            <td class="c-summary" data-label="Summary">Affected is the function <code>SocketSidebandData::ReadFromLengthPrefixed</code> of the file <code>src/sideband_sockets.cc</code> of the component Socket Sideband Reader. The manipulation of the argument bufferSize results in heap-based buffer overflow. The attack can be executed remotely</td>
+            <td class="c-summary" data-label="Summary">A heap-based buffer overflow was addressed with improved length validation. This issue is fixed in NI gRPC Device Server 2.21.0. A remote attacker may be able to cause a denial of service or memory corruption.</td>
             <td class="c-lead" data-label="Finder"><b class="me">GyuHyunJeon</b></td>
             <td class="c-link" data-label="Link"><a href="https://www.cve.org/CVERecord?id=CVE-2026-129920" target="_blank" rel="noopener noreferrer">CVE</a><a href="https://nvd.nist.gov/vuln/detail/cve-2026-129920" target="_blank" rel="noopener noreferrer">NVD</a></td>
           </tr>
