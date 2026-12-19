@@ -305,17 +305,6 @@ body.nav-open .scrim { opacity: 1; visibility: visible; }
 .ongoing,
 .coauthor { color: var(--mark); }
 
-.table tr.is-ongoing .c-period,
-.table tbody tr.is-ongoing:nth-child(even) .c-period {
-  color: var(--mark);
-  background-color: var(--mark-lo);
-  border-right-color: var(--mark);
-}
-@media (max-width: 48rem) {
-  .table tr.is-ongoing .c-period,
-  .table tbody tr.is-ongoing:nth-child(even) .c-period { border-left-color: var(--mark); }
-  .table tr.is-ongoing .c-period::before { color: var(--mark); }
-}
 
 .hero__lede {
   margin-top: clamp(1rem, 0.8rem + 0.6vw, 1.25rem);
@@ -1065,3 +1054,38 @@ body {
   .steps .degree { display: block; margin: 0.1rem 0 0; }
 }
 .steps .degree { white-space: nowrap; }
+
+/* 취약점 페이지: 섹션 제목 아래 한 줄 설명 */
+.section__note {
+  margin: -0.35rem 0 0.9rem;
+  font-size: var(--fs-small);
+  color: var(--ink-70);
+  line-height: 1.55;
+}
+/* 링크 칸: 아직 열리지 않은 공지 */
+.table--vuln .c-link .pending {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--mark);
+  white-space: nowrap;
+}
+.table--vuln .c-lead .c-sub { white-space: nowrap; }
+@media (max-width: 48rem) {
+  .table--vuln .c-link .pending { margin: 0.25rem 0 0 5.1rem; }
+  .table--vuln .c-lead .c-sub { margin-left: 5.1rem; }
+}
+
+/* 수행중 칸: 완료(초록) 칸처럼 줄마다 옅게 / 기본을 번갈아 */
+.table tr.is-ongoing .c-period {
+  color: var(--mark);
+  background-color: var(--mark-lo);
+  border-right-color: var(--mark);
+}
+.table tbody tr.is-ongoing:nth-child(even) .c-period { background-color: #d6e2f8; }
+@media (max-width: 48rem) {
+  .table tbody tr.is-ongoing .c-period,
+  .table tbody tr.is-ongoing:nth-child(even) .c-period { background-color: var(--mark-lo); border-left-color: var(--mark); }
+  .table tr.is-ongoing .c-period::before { color: var(--mark); }
+}
