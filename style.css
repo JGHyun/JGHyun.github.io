@@ -1093,7 +1093,7 @@ body {
 /* 취약점 표: ID 아래 CVSS 점수 (cve.org 기준) */
 .table--vuln .c-id .cvss {
   display: block;
-  font-size: var(--fs-small);
+  font-size: clamp(0.8rem, 0.77rem + 0.13vw, 0.875rem);
   font-weight: 500;
   color: var(--ink-70);
 }
