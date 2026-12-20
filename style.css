@@ -1089,3 +1089,14 @@ body {
   .table tbody tr.is-ongoing:nth-child(even) .c-period { background-color: var(--mark-lo); border-left-color: var(--mark); }
   .table tr.is-ongoing .c-period::before { color: var(--mark); }
 }
+
+/* 취약점 표: ID 아래 CVSS 점수 (cve.org 기준) */
+.table--vuln .c-id .cvss {
+  display: block;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--ink-70);
+}
+@media (max-width: 48rem) {
+  .table--vuln .c-id .cvss { margin-left: 5.1rem; }
+}
