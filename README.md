@@ -92,7 +92,7 @@ Network · IoT Security &nbsp;|&nbsp; ICS · CPS Security &nbsp;|&nbsp; Cyber Ra
 
 ## Upate(Latest)
 
-- 2026.12.19
+- 2026.12.31
   
 ---
 
